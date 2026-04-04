@@ -31,3 +31,6 @@ jobs:
 
       - name: Lint
         run: pnpm eslint .
+
+      - name: テスト
+        run: pnpm test
