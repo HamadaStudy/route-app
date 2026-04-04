@@ -19,6 +19,8 @@
 - PRボディにはissueのclose (`Closes #<番号>`) を含める
 - PRはmainブランチへのマージを対象とする
 - PR作成前に、チャット上でPRタイトル・ボディをMarkdown形式でプレビュー表示してから作成する
+- PR作成は `mcp__github__create_pull_request` を使う
+- MCP toolが認証エラー（`Incompatible auth server` 等）で失敗した場合は、`curl` + `.env` の `GITHUB_PAT` によるGitHub REST APIでフォールバックする（`gh` CLIはこの環境に未インストール）
 
 ### コミットルール
 - コミットメッセージは **日本語 + gitmoji** を使う
